@@ -1,0 +1,40 @@
+name: memory
+description: "背单词软件 - Memory"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.13.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.2
+  path_provider: ^2.1.4
+  file_picker: 10.3.10
+  uuid: ^4.5.1
+  flutter_staggered_animations: ^1.1.1
+  lpinyin: ^2.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - 3.jpg
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "3.jpg"
+  adaptive_icon_background: "#D6F5E6"
+  adaptive_icon_foreground: "3.jpg"
+  windows:
+    generate: true
+    image_path: "3.jpg"
+    icon_size: 256
